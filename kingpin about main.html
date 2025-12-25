@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelista Navigation</title>
+    <link rel="stylesheet" href="about main.css">
+   
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    
+
+<!-- NAVBAR -->
+<header class="header">
+  <div class="logo">kingpin</div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav class="nav" id="navMenu">
+    <a href="kingpin main.html">Home</a>
+    <a href="kingpin about main.html">About</a>
+    <a href="package main.html">Packages</a>
+    <a href="hotel.html">Hotels</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>ABOUT</h1>
+    <p>Home → about</p>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<section class="content">
+  <h2></h2>
+</section>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navMenu").classList.toggle("show");
+}
+</script>
+
+     <!-- about  -->
+        <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-img" data-aos="fade-right">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=60" alt="Beach Image">
+      </div>
+      <div class="about-content" data-aos="fade-left">
+        <h5>ABOUT US</h5>
+        <h2>WHO WE ARE?</h2>
+        <p>
+          Here, I focus on a range of items and features that we use in life without giving them a second thought, such as Coca Cola.
+          Dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- packages -->
+  <section class="pricing-section">
+    <div class="containe">
+      <div class="pricing-header" data-aos="fade-up">
+        <h2>We Provide Affordable Prices</h2>
+        <p>Well educated, intellectual people, especially scientists at all times demonstrate considerably.</p>
+      </div>
+
+      <div class="pricing-boxes">
+        <!-- Cheap Packages -->
+        <div class="pricing-box" data-aos="fade-right">
+          <h3>Cheap Packages</h3>
+          <span class="line"></span>
+          <ul>
+            <li><span>New York</span><span class="price">$1500</span></li>
+            <li><span>Maldives</span><span class="price">$1500</span></li>
+            <li><span>Sri Lanka</span><span class="price">$1500</span></li>
+            <li><span>Nepal</span><span class="price">$1500</span></li>
+            <li><span>Thailand</span><span class="price">$1500</span></li>
+          </ul>
+        </div>
+
+        <!-- Luxury Packages -->
+        <div class="pricing-box" data-aos="fade-up">
+          <h3>Luxury Packages</h3>
+          <span class="line"></span>
+          <ul>
+            <li><span>New York</span><span class="price">$1500</span></li>
+            <li><span>Maldives</span><span class="price">$1500</span></li>
+            <li><span>Sri Lanka</span><span class="price">$1500</span></li>
+            <li><span>Nepal</span><span class="price">$1500</span></li>
+            <li><span>Thailand</span><span class="price">$1500</span></li>
+          </ul>
+        </div>
+
+        <!-- Camping Packages -->
+        <div class="pricing-box" data-aos="fade-left">
+          <h3>Camping Packages</h3>
+          <span class="line"></span>
+          <ul>
+            <li><span>New York</span><span class="price">$1500</span></li>
+            <li><span>Maldives</span><span class="price">$1500</span></li>
+            <li><span>Sri Lanka</span><span class="price">$1500</span></li>
+            <li><span>Nepal</span><span class="price">$1500</span></li>
+            <li><span>Thailand</span><span class="price">$1500</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- other issu -->
+ <section class="help-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Other issues we can help you with</h2>
+        <p>We all live in an age that belongs to the young at heart. Life that is.</p>
+      </div>
+
+      <div class="help-boxes">
+        <div class="help-box" data-aos="fade-right">
+          <img src="https://i.pinimg.com/1200x/bd/68/43/bd6843996662724de93cd7a187841712.jpg" alt="Car">
+          <h3>Rent a Car</h3>
+          <p>The preservation of human life is the ultimate value, a pillar of ethics and the foundation.</p>
+        </div>
+
+        <div class="help-box" data-aos="fade-up">
+          <img src="https://i.pinimg.com/1200x/da/8b/64/da8b64ec48e877706e25bc577bc3133a.jpg" alt="Cruise">
+          <h3>Cruise Booking</h3>
+          <p>I was always somebody who felt quite sorry for myself, what I had not got compared.</p>
+        </div>
+
+        <div class="help-box" data-aos="fade-up">
+          <img src="https://i.pinimg.com/736x/85/e4/1e/85e41e2ea22b2aa11bc5739a45970b7f.jpg" alt="To Do">
+          <h3>To Do List</h3>
+          <p>The following article covers a topic that has recently moved to center stage—at least it seems.</p>
+        </div>
+
+        <div class="help-box" data-aos="fade-left">
+          <img src="https://i.pinimg.com/736x/a8/de/d3/a8ded342ac92b01130c954832b0a7a84.jpg" alt="Food">
+          <h3>Food Features</h3>
+          <p>There are many kinds of narratives and organizing principles. Science is driven by evidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- testi -->
+   
+<div class="items">
+  
+ <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title"><img src="https://img.icons8.com/ultraviolet/40/000000/quote-left.png"></h4>
+                        
+                        <div class="template-demo">
+                            <p>Online reviews can make or break a customer's decision to make a purchase. Read about these customer review sites where your customers'</p>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+
+                              <div class="col-sm-2">
+
+                                    <img class="profile-pic" src="https://img.icons8.com/bubbles/100/000000/edit-user.png">
+                                    
+                              </div>
+
+                              <div class="col-sm-10">
+                                    
+                                    <div class="profile">
+                                      
+                                      <h4 class="cust-name">Delbert Simonas</h4>
+                                    <p class="cust-profession"
+>Store Owner</p>    
+
+                                    </div>
+                                    
+                                    
+                              </div>
+                              
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title"><img src="https://img.icons8.com/ultraviolet/40/000000/quote-left.png"></h4>
+                        
+                        <div class="template-demo">
+                            <p>When you think of Apple you automatically think expensive if your anything like me. When purchasing this laptop I was skeptical on laptops i purchased.</p>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+
+                              <div class="col-sm-2">
+
+                                   <img class="profile-pic" src="https://img.icons8.com/bubbles/100/000000/edit-user.png">
+
+
+                                    
+                              </div>
+
+                              <div class="col-sm-10">
+                                    
+                                    <div class="profile">
+                                      
+                                      <h4 class="cust-name">Tikoh Amin</h4>
+                                    <p class="cust-profession
+">Salon Owner</p>    
+
+                                    </div>
+                                    
+                                    
+                              </div>
+                              
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title"><img src="https://img.icons8.com/ultraviolet/40/000000/quote-left.png"></h4>
+                        
+                        <div class="template-demo">
+                            <p>I&rsquo;ve wanted a MacBook for a while now because of the build quality and the simplicity of the OS. I spend an average 6 hours a day using it for college and the battery still has a fair.</p>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+
+                              <div class="col-sm-2">
+
+                                    <img class="profile-pic" src="https://img.icons8.com/bubbles/100/000000/edit-user.png">
+                                    
+                              </div>
+
+                              <div class="col-sm-10">
+                                    
+                                    <div class="profile">
+                                      
+                                      <h4 class="cust-name">Malachi Lensing</h4>
+                                    <p class="cust-profession
+">Marketing Manager</p>    
+
+                                    </div>
+                                    
+                                    
+                              </div>
+                              
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title"><img src="https://img.icons8.com/ultraviolet/40/000000/quote-left.png"></h4>
+                        
+                        <div class="template-demo">
+                            <p>This MacBook has excellent processing speed. The screen is crystal clear and I really enjoy the touchbar. I set up the fingerprint reader.</p>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+
+                              <div class="col-sm-2">
+
+                                    <img class="profile-pic" src="https://img.icons8.com/bubbles/100/000000/edit-user.png">
+                                    
+                              </div>
+
+                              <div class="col-sm-10">
+                                    
+                                    <div class="profile">
+                                      
+                                      <h4 class="cust-name">Christian Isla</h4>
+                                    <p class="cust-profession
+">Android Developer</p>    
+
+                                    </div>
+                                    
+                                    
+                              </div>
+                              
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title"><img src="https://img.icons8.com/ultraviolet/40/000000/quote-left.png"></h4>
+                        
+                        <div class="template-demo">
+                            <p>For the last 10 years, I have owned an old Gateway laptop. Although it was amazing and lasted me, it was time for an upgrade. I own an Apple phone so I decided to look into a computer.</p>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+
+                              <div class="col-sm-2">
+
+                                    <img class="profile-pic" src="https://img.icons8.com/bubbles/100/000000/edit-user.png">
+                                    
+                              </div>
+
+                              <div class="col-sm-10">
+                                    
+                                    <div class="profile">
+                                      
+                                      <h4 class="cust-name">Lori Charles</h4>
+                                    <p class="cust-profession
+">Sales manager</p>    
+
+                                    </div>
+                                    
+                                    
+                              </div>
+                              
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+</div>
+<!-- footer  -->
+ <footer class="footer">
+    <div class="contaner">
+
+        <!-- ABOUT -->
+        <div class="footer-col fade-in">
+            <h2>ABOUT AGENCY</h2>
+            <p>
+                The world has become so fast paced that people don’t want to stand by 
+                reading a page of information, they would much rather look at a 
+                presentation and understand the message.
+            </p>
+        </div>
+
+        <!-- LINKS -->
+        <div class="footer-col fade-in">
+            <h2>NAVIGATION LINKS</h2>
+            <div class="links">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Feature</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                </ul>
+
+                <ul>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-col fade-in">
+            <h2>NEWSLETTER</h2>
+            <p>
+                For business professionals caught between high OEM price and mediocre print.
+            </p>
+            <div class="newsletter">
+                <input type="email" placeholder="Email Address">
+                <button>→</button>
+            </div>
+        </div>
+
+        <!-- INSTA FEED -->
+        <div class="footer-col fade-in">
+            <h2>INSTAFEED</h2>
+            <div class="insta-grid">
+                <img src="https://i.pinimg.com/1200x/f6/a6/80/f6a68049dda3b982ef1094424880760b.jpg">
+                <img src="https://i.pinimg.com/736x/cf/41/b2/cf41b2684d1ef0302d68de61df140cf2.jpg">
+                <img src="https://i.pinimg.com/1200x/61/6e/77/616e7711c1841ddb760d4e6527430c72.jpg">
+                <img src="https://i.pinimg.com/1200x/8e/c3/03/8ec3039726d6d550f37e41b8561cdc26.jpg">
+                <img src="https://i.pinimg.com/736x/2f/27/08/2f27088cf1149c60b423bb3836c5534c.jpg">
+                <img src="https://i.pinimg.com/1200x/87/d8/02/87d80227d335a4906251c266bc46bc0a.jpg">
+            </div>
+        </div>
+
+    </div>
+
+    <p class="copy">Copyright ©2025 All rights reserved | Made with by Naveen kumar</p>
+</footer>
+
+ <!-- footer end  -->
+
+
+<!-- testi js -->
+ 
+  <script>
+    $(document).ready(function(){
+    
+    $('.items').slick({
+  dots: true,
+  infinite: true,
+  speed: 800,
+ autoplay: true,
+ autoplaySpeed: 2000,
+  slidesToShow: 4,
+  slidesToScroll: 4,
+  responsive: [
+    {
+      breakpoint: 1024,
+      settings: {
+        slidesToShow: 3,
+        slidesToScroll: 3,
+        infinite: true,
+        dots: true
+      }
+    },
+    {
+      breakpoint: 600,
+      settings: {
+        slidesToShow: 2,
+        slidesToScroll: 2
+      }
+    },
+    {
+      breakpoint: 480,
+      settings: {
+        slidesToShow: 1,
+        slidesToScroll: 1
+      }
+    }
+
+  ]
+});
+          });
+  </script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+  <script>
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("navMenu");
+
+hamburger.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+    hamburger.classList.toggle("open");
+});
+</script>
+</body>
+</html>
+
+
